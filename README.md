@@ -4,6 +4,8 @@
 
 **把基岩版附加包《[苦力怕论坛] 量筒的起床战争 1.1》移植到 Minecraft Java 1.21.11**
 
+**原帖：![点击此处](https://klpbbs.com/thread-157754-1-1.html)
+
 27 张地图 · 124 个队伍点位 · 商店 · 团队升级 · 陷阱 · 资源生成 · 床与重生 · 事件时间线 · 完整胜负结算
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-Java%201.21.11-62B47A?style=flat-square)
