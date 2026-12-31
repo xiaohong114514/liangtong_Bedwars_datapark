@@ -1,0 +1,11 @@
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:red_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:blue_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:yellow_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:green_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:pink_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:cyan_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:white_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:gray_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:purple_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:brown_bed"}}] run kill @s
+execute as @e[type=minecraft:item,nbt={Item:{id:"minecraft:orange_bed"}}] run kill @s

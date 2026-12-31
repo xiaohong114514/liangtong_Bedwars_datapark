@@ -1,0 +1,11 @@
+execute if score @s bw.team matches 0 run function bedwars:team/red/equip_armor
+execute if score @s bw.team matches 1 run function bedwars:team/blue/equip_armor
+execute if score @s bw.team matches 2 run function bedwars:team/yellow/equip_armor
+execute if score @s bw.team matches 3 run function bedwars:team/green/equip_armor
+execute if score @s bw.team matches 4 run function bedwars:team/pink/equip_armor
+execute if score @s bw.team matches 5 run function bedwars:team/cyan/equip_armor
+execute if score @s bw.team matches 6 run function bedwars:team/white/equip_armor
+execute if score @s bw.team matches 7 run function bedwars:team/gray/equip_armor
+execute if score @s bw.team matches 8 run function bedwars:team/purple/equip_armor
+execute if score @s bw.team matches 9 run function bedwars:team/brown/equip_armor
+execute if score @s bw.team matches 10 run function bedwars:team/orange/equip_armor

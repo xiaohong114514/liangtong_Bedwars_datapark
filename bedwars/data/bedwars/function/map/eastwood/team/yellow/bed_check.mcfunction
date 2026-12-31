@@ -1,0 +1,4 @@
+execute if entity @a[team=bw2,distance=..8] run function bedwars:map/eastwood/team/yellow/restore_bed
+execute if entity @a[team=bw2,distance=..8] run return 0
+execute if entity @a[distance=..8] run function bedwars:map/eastwood/team/yellow/destroy_bed
+execute unless entity @a[distance=..8] run function bedwars:map/eastwood/team/yellow/restore_bed

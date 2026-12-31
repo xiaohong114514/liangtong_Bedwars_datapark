@@ -1,0 +1,10 @@
+{
+ "criteria": {
+  "never": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "function": "bedwars:item/bug_spawn"
+ }
+}

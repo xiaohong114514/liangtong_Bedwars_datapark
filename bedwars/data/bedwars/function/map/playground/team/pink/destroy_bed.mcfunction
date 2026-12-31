@@ -1,0 +1,8 @@
+scoreboard players set bw.team.pink.bed bw.data 0
+execute in bedwars:arena run setblock 431 62 2598 minecraft:air
+execute in bedwars:arena run setblock 432 62 2598 minecraft:air
+tellraw @a [{"text":"🛏 ","color":"gray"},{"text":"粉队的床被摧毁了！","color":"red"}]
+title @a subtitle {"text":"粉队的床被摧毁了！","color":"red"}
+title @a title {"text":"","color":"red"}
+playsound minecraft:entity.ender_dragon.growl master @a ~ ~ ~ 0.9 1.2
+function bedwars:game/check_win

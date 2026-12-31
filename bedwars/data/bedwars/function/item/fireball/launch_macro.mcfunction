@@ -1,0 +1,1 @@
+$execute anchored eyes positioned ^ ^ ^0.8 run summon minecraft:fireball ~ ~ ~ {Tags:["bw.fireball"],ExplosionPower:20b,NoGravity:1b,Motion:[$(mx)d,$(my)d,$(mz)d],acceleration_power:0.0375d,Passengers:[{id:"minecraft:marker",Tags:["bw.fb_mark"]}]}

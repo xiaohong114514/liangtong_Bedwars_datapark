@@ -1,0 +1,11 @@
+execute if score @s bw.team matches 0 run give @s minecraft:red_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 1 run give @s minecraft:blue_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 2 run give @s minecraft:yellow_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 3 run give @s minecraft:green_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 4 run give @s minecraft:pink_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 5 run give @s minecraft:cyan_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 6 run give @s minecraft:white_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 7 run give @s minecraft:gray_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 8 run give @s minecraft:purple_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 9 run give @s minecraft:brown_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16
+execute if score @s bw.team matches 10 run give @s minecraft:orange_wool[minecraft:can_place_on={},minecraft:tooltip_display={hidden_components:["minecraft:can_place_on"]}] 16

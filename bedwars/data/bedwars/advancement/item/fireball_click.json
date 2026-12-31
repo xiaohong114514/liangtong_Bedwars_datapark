@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "minecraft:fire_charge"
+     ]
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bedwars:item/fireball/launch"
+ }
+}

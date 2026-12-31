@@ -1,0 +1,43 @@
+advancement revoke @s only bedwars:item/water_use
+scoreboard players set #water bw.tmp 0
+execute anchored eyes positioned ^ ^ ^0.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^0.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^0.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^0.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^1.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^1.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^1.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^1.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^1.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^2.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^2.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^2.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^2.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^2.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^3.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^3.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^3.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^3.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^3.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^4.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^4.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^4.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^4.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^4.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^5.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^5.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^5.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^5.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^5.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^6.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^6.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^6.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^6.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^6.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^7.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^7.2 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^7.4 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^7.6 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^7.8 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute anchored eyes positioned ^ ^ ^8.0 unless block ~ ~ ~ #bedwars:fireball_pass positioned ^ ^ ^-0.4 run return run function bedwars:item/water/place
+execute if score #water bw.tmp matches 0 run function bedwars:shop/give/water

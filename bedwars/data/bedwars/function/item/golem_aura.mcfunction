@@ -1,0 +1,11 @@
+execute if entity @s[tag=bw.mob.0] as @a[tag=!team_red,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.1] as @a[tag=!team_blue,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.2] as @a[tag=!team_yellow,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.3] as @a[tag=!team_green,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.4] as @a[tag=!team_pink,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.5] as @a[tag=!team_cyan,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.6] as @a[tag=!team_white,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.7] as @a[tag=!team_gray,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.8] as @a[tag=!team_purple,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.9] as @a[tag=!team_brown,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack
+execute if entity @s[tag=bw.mob.10] as @a[tag=!team_orange,gamemode=!spectator,distance=..3] run damage @s 4 minecraft:mob_attack

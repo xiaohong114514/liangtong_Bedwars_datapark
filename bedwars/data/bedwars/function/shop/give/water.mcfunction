@@ -1,0 +1,1 @@
+give @s minecraft:paper[minecraft:custom_name={text:"水桶",italic:0b},minecraft:item_model="minecraft:water_bucket",minecraft:lore=[{text:"右键使用：放置水源",color:"gray",italic:0b}],minecraft:consumable={consume_seconds:0.05f,animation:"none",sound:"minecraft:item.bucket.empty",has_consume_particles:false},minecraft:use_cooldown={seconds:0.2},minecraft:custom_data={bw:"water"}] 1

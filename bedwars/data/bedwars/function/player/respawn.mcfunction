@@ -1,0 +1,12 @@
+execute if score @s bw.team matches -1 run return 0
+execute if score @s bw.team matches 0 run function bedwars:player/respawn/red
+execute if score @s bw.team matches 1 run function bedwars:player/respawn/blue
+execute if score @s bw.team matches 2 run function bedwars:player/respawn/yellow
+execute if score @s bw.team matches 3 run function bedwars:player/respawn/green
+execute if score @s bw.team matches 4 run function bedwars:player/respawn/pink
+execute if score @s bw.team matches 5 run function bedwars:player/respawn/cyan
+execute if score @s bw.team matches 6 run function bedwars:player/respawn/white
+execute if score @s bw.team matches 7 run function bedwars:player/respawn/gray
+execute if score @s bw.team matches 8 run function bedwars:player/respawn/purple
+execute if score @s bw.team matches 9 run function bedwars:player/respawn/brown
+execute if score @s bw.team matches 10 run function bedwars:player/respawn/orange

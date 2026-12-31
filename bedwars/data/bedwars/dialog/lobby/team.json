@@ -1,0 +1,125 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "选择队伍",
+  "color": "gold"
+ },
+ "body": {
+  "type": "minecraft:plain_message",
+  "contents": "点击选择你的队伍。不同地图可用队伍数量不同。"
+ },
+ "columns": 3,
+ "can_close_with_escape": true,
+ "actions": [
+  {
+   "label": {
+    "text": "红队",
+    "color": "red"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 400"
+   }
+  },
+  {
+   "label": {
+    "text": "蓝队",
+    "color": "blue"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 401"
+   }
+  },
+  {
+   "label": {
+    "text": "黄队",
+    "color": "yellow"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 402"
+   }
+  },
+  {
+   "label": {
+    "text": "绿队",
+    "color": "green"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 403"
+   }
+  },
+  {
+   "label": {
+    "text": "粉队",
+    "color": "light_purple"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 404"
+   }
+  },
+  {
+   "label": {
+    "text": "青队",
+    "color": "dark_aqua"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 405"
+   }
+  },
+  {
+   "label": {
+    "text": "白队",
+    "color": "white"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 406"
+   }
+  },
+  {
+   "label": {
+    "text": "灰队",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 407"
+   }
+  },
+  {
+   "label": {
+    "text": "紫队",
+    "color": "dark_purple"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 408"
+   }
+  },
+  {
+   "label": {
+    "text": "棕队",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 409"
+   }
+  },
+  {
+   "label": {
+    "text": "橙队",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bw.shop set 410"
+   }
+  }
+ ]
+}

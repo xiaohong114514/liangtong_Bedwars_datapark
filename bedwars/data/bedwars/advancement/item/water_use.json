@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "drink": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "minecraft:paper"
+     ]
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bedwars:item/water_use"
+ }
+}

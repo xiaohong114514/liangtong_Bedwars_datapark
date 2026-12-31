@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:using_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "minecraft:snowball"
+     ]
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bedwars:item/ball/use"
+ }
+}

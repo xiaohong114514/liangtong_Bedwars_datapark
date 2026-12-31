@@ -1,0 +1,3 @@
+scoreboard players set bw.team.blue.bed bw.data 0
+execute in bedwars:arena run setblock 1024 72 452 minecraft:air
+execute in bedwars:arena run setblock 1024 72 453 minecraft:air

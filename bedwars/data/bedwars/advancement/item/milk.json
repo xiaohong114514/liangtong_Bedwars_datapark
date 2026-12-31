@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "drink": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "minecraft:milk_bucket"
+     ]
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bedwars:item/milk"
+ }
+}
